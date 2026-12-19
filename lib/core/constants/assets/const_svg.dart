@@ -1,0 +1,181 @@
+class ConstSvgIcons {
+  static const String basePath = 'assets/svg/';
+
+  //! arrows
+  static const String iosArrowLeft = "${basePath}arrow_left_ios.svg";
+
+  static const String profile = "${basePath}profile.svg";
+  static const String location = "${basePath}location.svg";
+  static const String settings = "${basePath}settings.svg";
+  static const String expensess = "${basePath}expenses.svg";
+  static const String calender = "${basePath}calender.svg";
+  //!aprovide, pending , rejected
+  static const String approved = "${basePath}approved.svg";
+  static const String pending = "${basePath}pending.svg";
+  static const String rejected = "${basePath}rejected.svg";
+  //!delete
+  static const String delete = "${basePath}delete.svg";
+  static const String noData = "${basePath}no_data.svg";
+  static const String hollyday = "${basePath}nodata_one.svg";
+  static const String upload = "${basePath}upload.svg";
+  static const String images = "${basePath}image_with_out.svg";
+  static const String travleExpenses = "${basePath}travel_expenses.svg";
+  static const String accomadation = "${basePath}accomodation.svg";
+  static const String foodExpenses = "${basePath}food_expenses.svg";
+  static const String otherExpenses = "${basePath}other_expenses.svg";
+  static const String errorImage = "${basePath}error_image.svg";
+  static const String customer = "${basePath}customer.svg";
+  static const String add = "${basePath}add.svg";
+  static const String close = "${basePath}close.svg";
+  static const String darkTheme = "${basePath}dark_theme.svg";
+  static const String logout = "${basePath}logout.svg";
+  static const String locationTwo = "${basePath}location_two.svg";
+  static const String orders = "${basePath}order.svg";
+  static const String payments = "${basePath}payment.svg";
+  static const String activity = "${basePath}activity.svg";
+  static const String call = "${basePath}call.svg";
+  static const String viewOrder = "${basePath}view_order.svg";
+  static const String createOrder = "${basePath}create_order.svg";
+  static const String viewCart = "${basePath}view_cart.svg";
+  static const String closeRound = "${basePath}close_round.svg";
+  static const String sales0rder = "${basePath}sales_order.svg";
+  static const String edit = "${basePath}edit.svg";
+  static const String product = "${basePath}product2.svg";
+  static const String paymentCall = "${basePath}payment_call.svg";
+  static const String scanCall = "${basePath}scan.svg";
+  static const String salesCall = "${basePath}sales_call.svg";
+  static const String clinic = "${basePath}clinic.svg";
+  static const String filter = "${basePath}filter.svg";
+  static const String plus = "${basePath}plus.svg";
+  static const String salesReturn = "${basePath}salesReturn.svg";
+  static const String addItem = "${basePath}add_item.svg";
+  static const String arrowRightAndroid = "${basePath}arrow_right_andro.svg";
+
+  static const String applyLeave = "${basePath}apply_leave.svg";
+  static const String leaveHistory = "${basePath}leave_history.svg";
+  static const String holidays = "${basePath}hollyday.svg";
+  static const String task = "${basePath}task.svg";
+  static const String paymentHistory = "${basePath}payment_history.svg";
+  static const String customerBill = "${basePath}customer_bill.svg";
+  static const String expenses = "${basePath}expensess.svg";
+  static const String expensesHistory = "${basePath}expensess_list.svg";
+  static const String exApproval = "${basePath}ex_approval.svg";
+  static const String trackingHome = "${basePath}tracking_home.svg";
+  static const String taskHome = "${basePath}task_home.svg";
+  static const String urgent = "${basePath}urgent.svg";
+  static const String visibleEye = "${basePath}visible_eye.svg";
+  static const String invisibleEye = "${basePath}hide_eye.svg";
+  static const String dispatchIcon = "${basePath}infoError.svg";
+  static const String orderEditApproval = "${basePath}order_edit_approval.svg";
+  static const String upperLeftArrow = "${basePath}uperleft_arrow.svg";
+  static const String performance = "${basePath}perfomance.svg";
+  static const String performer = "${basePath}perfomer.svg";
+
+  static const String rankOne = "${basePath}rank_one.svg";
+  static const String rankTwo = "${basePath}rank_two.svg";
+  static const String rankThree = "${basePath}rank_three.svg";
+  static const String leader = "${basePath}leader.svg";
+  // static const String tick = "${basePath}tick.svg";
+  // static const String images = "${basePath}images.svg";
+  //
+
+  static const String minumise = "${basePath}minumise.svg";
+
+  static const String tracking = "${basePath}tracking.svg";
+  static const String leaveApproval = "${basePath}leave_approval.svg";
+  static const String expenseApprovel = "${basePath}expenses_approvel.svg";
+  static const String leaveApprovel = "${basePath}leave_approvel.svg";
+  static const String privacyPolicy = "${basePath}privacy.svg";
+  static const String person = "${basePath}person.svg";
+  static const String expensesList = "${basePath}expense_list.svg";
+  static const String delivered = "${basePath}delivered.svg";
+  static const String employee = "${basePath}employee.svg";
+  static const String markin = "${basePath}mark_in.svg";
+  static const String markout = "${basePath}mark_out.svg";
+  static const String refresh = "${basePath}refresh.svg";
+  static const String battery = "${basePath}battery.svg";
+  static const String needToDelevered = "${basePath}need_to_delivery.svg";
+  static const String deliveredDone = "${basePath}delivered_done.svg";
+  static const String mapShow = "${basePath}map_show.svg";
+  static const String currentLocation = "${basePath}current_location.svg";
+  static const String assignedJob = "${basePath}assigned_job.svg";
+  static const String completedjob = "${basePath}completed_job.svg";
+  static const String arrowRight = "${basePath}arrow_right.svg";
+  static const String job = "${basePath}job.svg";
+  static const String jobCircle = "${basePath}job_circle.svg";
+  static const String qrCode = "${basePath}qr_code.svg";
+  static const String callTwo = "${basePath}call_two.svg";
+  static const String album = "${basePath}photo.svg";
+  static const String feedback = "${basePath}feedback.svg";
+  static const String clincLocation = "${basePath}cliniclocation.svg";
+  static const String direction = "${basePath}direction.svg";
+  static const String onlinepay = "${basePath}onlinepay.svg";
+  static const String courrierExpenses = "${basePath}corrior.svg";
+  static const String addData = "${basePath}addData.svg";
+  static const String requestItem = "${basePath}request_item.svg";
+  static const String cameraSelect = "${basePath}camera_select.svg";
+  static const String notification = "${basePath}notification.svg";
+  static const String messages = "${basePath}messages.svg";
+  static const String message = "${basePath}message.svg";
+  static const String notiFilter = "${basePath}noti1.svg";
+  static const String notiMessage = "${basePath}noti_message.svg";
+  static const String bellOutline = "${basePath}bell_outline.svg";
+
+  static const String outstanding = "${basePath}outstanding.svg";
+  static const String wallet = "${basePath}wallet.svg";
+  static const String upArrow = "${basePath}uparrow.svg";
+  static const String orderPerfomance = "${basePath}orders_perfom.svg";
+  static const String paymentCard = "${basePath}payment_card.svg";
+  static const String arrowDown = "${basePath}arrow_down.svg";
+  static const String filterSorting = "${basePath}fltter.svg";
+  //!bottom nav bar
+  static const String homeFill = "${basePath}home_fill.svg";
+  static const String homeOutline = "${basePath}home_outline.svg";
+  static const String doctorOutline = "${basePath}doctor_outline.svg";
+  static const String doctorFill = "${basePath}doctor_fill.svg";
+  static const String productFill = "${basePath}product_fill.svg";
+  static const String productOutline = "${basePath}product_outline.svg";
+  static const String staffFill = "${basePath}staff_fill.svg";
+  static const String staffOutline = "${basePath}staff_outline.svg";
+  // static const String profileFill = "${basePath}profile_fill.svg";
+  static const String profileOutline = "${basePath}profile_outline.svg";
+  static const String back = "${basePath}arrow_backword_android.svg";
+
+  static const String search = "${basePath}search.svg";
+  static const String check = "${basePath}check.svg";
+
+  //!teeth
+  static const String teeth = "${basePath}teeth.svg";
+  static const String ll1 = "${basePath}dental/ll1.svg";
+  static const String ll2 = "${basePath}dental/ll2.svg";
+  static const String ll3 = "${basePath}dental/ll3.svg";
+  static const String ll4 = "${basePath}dental/ll4.svg";
+  static const String ll5 = "${basePath}dental/ll5.svg";
+  static const String ll6 = "${basePath}dental/ll6.svg";
+  static const String ll7 = "${basePath}dental/ll7.svg";
+  static const String ll8 = "${basePath}dental/ll8.svg";
+  static const String lr1 = "${basePath}dental/lr1.svg";
+  static const String lr2 = "${basePath}dental/lr2.svg";
+  static const String lr3 = "${basePath}dental/lr3.svg";
+  static const String lr4 = "${basePath}dental/lr4.svg";
+  static const String lr5 = "${basePath}dental/lr5.svg";
+  static const String lr6 = "${basePath}dental/lr6.svg";
+  static const String lr7 = "${basePath}dental/lr7.svg";
+  static const String lr8 = "${basePath}dental/lr8.svg";
+  static const String ur1 = "${basePath}dental/ur1.svg";
+  static const String ur2 = "${basePath}dental/ur2.svg";
+  static const String ur3 = "${basePath}dental/ur3.svg";
+  static const String ur4 = "${basePath}dental/ur4.svg";
+  static const String ur5 = "${basePath}dental/ur5.svg";
+  static const String ur6 = "${basePath}dental/ur6.svg";
+  static const String ur7 = "${basePath}dental/ur7.svg";
+  static const String ur8 = "${basePath}dental/ur8.svg";
+  static const String ul1 = "${basePath}dental/ul1.svg";
+  static const String ul2 = "${basePath}dental/ul2.svg";
+  static const String ul3 = "${basePath}dental/ul3.svg";
+  static const String ul4 = "${basePath}dental/ul4.svg";
+  static const String ul5 = "${basePath}dental/ul5.svg";
+  static const String ul6 = "${basePath}dental/ul6.svg";
+  static const String ul7 = "${basePath}dental/ul7.svg";
+  static const String ul8 = "${basePath}dental/ul8.svg";
+}
